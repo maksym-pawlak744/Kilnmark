@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Kilnmark.Api/Kilnmark.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Kilnmark.Api.Tests/Kilnmark.Api.Tests.csproj" />
+  </Folder>
+</Solution>

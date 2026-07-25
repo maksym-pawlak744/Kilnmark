@@ -1,0 +1,40 @@
+### Health
+GET http://localhost:5000/health
+
+### List kilns
+GET http://localhost:5000/api/v1/kilns
+
+### Create kiln
+POST http://localhost:5000/api/v1/kilns
+Content-Type: application/json
+
+{
+  "code": "K-01",
+  "studioRoom": "Main Bay",
+  "size": "Medium",
+  "fuel": "Electric",
+  "maxCone": 8,
+  "shelfCapacity": 4,
+  "notes": "Everyday glaze firings"
+}
+
+### Queue firing
+POST http://localhost:5000/api/v1/kilns/replace-with-id/firings
+Content-Type: application/json
+
+{
+  "title": "Celadon cups",
+  "potterName": "Maya Chen",
+  "cone": 6,
+  "shelfCount": 2,
+  "scheduledOn": "2026-08-10",
+  "glazeNotes": "Keep cone packs visible"
+}
+
+### Start firing
+PATCH http://localhost:5000/api/v1/kilns/replace-with-id/firings/replace-firing-id
+Content-Type: application/json
+
+{
+  "status": "Firing"
+}
